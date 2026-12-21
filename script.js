@@ -3,6 +3,25 @@
   root.classList.remove("no-js");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* ---------- cursor spotlight ---------- */
+  const spot = document.querySelector(".spotlight");
+  if (spot && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    let tx = innerWidth / 2, ty = innerHeight / 3, x = tx, y = ty, raf = 0;
+    const draw = () => {
+      x += (tx - x) * (reduce ? 1 : 0.18);
+      y += (ty - y) * (reduce ? 1 : 0.18);
+      spot.style.setProperty("--sx", `${x.toFixed(1)}px`);
+      spot.style.setProperty("--sy", `${y.toFixed(1)}px`);
+      raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.5 ? requestAnimationFrame(draw) : 0;
+    };
+    window.addEventListener("pointermove", (e) => {
+      tx = e.clientX; ty = e.clientY;
+      spot.classList.add("is-on");
+      if (!raf) raf = requestAnimationFrame(draw);
+    }, { passive: true });
+    document.documentElement.addEventListener("pointerleave", () => spot.classList.remove("is-on"));
+  }
+
   /* ---------- typed command ---------- */
   const typed = document.querySelector(".typed");
   if (typed) {

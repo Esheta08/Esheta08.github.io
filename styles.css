@@ -428,6 +428,17 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var
 .track-head.is-still .track-head__no { color: var(--pink); }
 .track-head.is-still .wave i { background: var(--line); }
 
+/* ---------- cursor spotlight ---------- */
+.spotlight {
+  position: fixed; inset: 0; z-index: 45; pointer-events: none; opacity: 0;
+  background:
+    radial-gradient(260px circle at var(--sx, 50%) var(--sy, 50%), rgba(255,236,220,.075), transparent 70%),
+    radial-gradient(620px circle at var(--sx, 50%) var(--sy, 50%), rgba(236,106,145,.10), transparent 72%);
+  mix-blend-mode: screen; transition: opacity .5s;
+}
+.spotlight.is-on { opacity: 1; }
+@media (hover: none), (pointer: coarse) { .spotlight { display: none; } }
+
 /* ---------- reveal ---------- */
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
 .reveal.is-in { opacity: 1; transform: none; }
