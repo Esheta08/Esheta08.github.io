@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esheta — Low latency, high ambition</title>
+  <meta name="description" content="Esheta — computer science student building backend systems, distributed systems and the infrastructure that runs AI.">
+  <meta property="og:title" content="Esheta — Low latency, high ambition">
+  <meta property="og:description" content="Systems × machine learning. LLMGate, CollabWrite-C, VMI-Sentinel and more.">
+  <meta property="og:image" content="assets/projects/llmgate/screenshot-2.png">
+  <meta name="theme-color" content="#121110">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23121110'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='42' font-style='italic' fill='%23ec6a91'>E</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top">Esheta<span>.</span></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#honours">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero__art">
+        <div class="record-wrap" aria-hidden="true">
+          <div class="record"><div class="record__label"><b>ESHETA</b><small>33⅓ RPM</small></div></div>
+          <div class="record__sheen"></div>
+        </div>
+        <div class="sleeve" aria-hidden="true">
+          <div class="sleeve__sun"></div>
+          <div class="sleeve__waves"></div>
+          <p class="sleeve__artist mono">ESHETA</p>
+          <p class="sleeve__cat mono">5 TRACKS</p>
+          <p class="sleeve__title">Curiosity,<br><em>compiled.</em></p>
+          <p class="sleeve__sticker mono">incl. the single<br><b>LLMGate</b></p>
+        </div>
+      </div>
+      <div class="hero__text">
+        <p class="kicker mono"><span class="dot"></span> New release · Long play · Class of 2028</p>
+        <h1 class="hero__name" id="hero-name">Esheta</h1>
+        <p class="hero__tagline">Low latency, <em>high ambition.</em></p>
+        <p class="hero__cmd mono" aria-label="while (curious) { build(); }"><span class="prompt">$</span> <span class="typed" data-text="while (curious) { build(); }"></span><span class="caret" aria-hidden="true"></span></p>
+        <p class="hero__sub">I like understanding things from the inside out — breaking down complex problems, exploring new technologies, and building solutions that actually work.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">View projects</a>
+          <a class="btn" href="https://github.com/Esheta08" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/esheta08/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-label="About">
+      <p class="chapter mono reveal"><span>Liner notes</span> about</p>
+      <div class="about reveal">
+        <div class="about__text">
+          <p>Hey, I'm Esheta! I'm a Computer Science student at Graphic Era University, fascinated by the engineering that makes technology work.</p>
+          <p>I enjoy exploring different layers of computer science — from understanding memory, concurrency, and networking at a low level to building intelligent systems powered by machine learning and LLMs.</p>
+          <p>My projects reflect that curiosity: a real-time collaborative editor built using C sockets, a cache and load-balancing simulator, and LLMGate, a gateway designed to make LLM applications more cost-efficient and reliable. I've also explored computer vision, NLP, and anomaly detection through machine learning.</p>
+          <p>I'm particularly drawn to problems that bring together analytical thinking and practical engineering — where understanding the fundamentals matters just as much as building something meaningful with them.</p>
+        </div>
+        <aside class="edu" aria-labelledby="edu-title">
+          <h3 class="mono label" id="edu-title">credits · education</h3>
+          <div class="edu__item">
+            <p class="edu__title">B.Tech, Computer Science &amp; Engineering</p>
+            <p class="edu__where">Graphic Era (Deemed to be University), Dehradun</p>
+            <p class="edu__meta mono">2024 — 2028 · CGPA <b>9.54</b>/10</p>
+          </div>
+          <div class="edu__item">
+            <p class="edu__title">Class 12 (CBSE)</p>
+            <p class="edu__where">GNMPS, Himachal Pradesh</p>
+            <p class="edu__meta mono">2024 · <b>93%</b></p>
+          </div>
+          <div class="edu__item">
+            <p class="edu__title">Class 10 (CBSE)</p>
+            <p class="edu__where">GNMPS, Himachal Pradesh</p>
+            <p class="edu__meta mono">2022 · <b>94.6%</b></p>
+          </div>
+        </aside>
+      </div>
+
+      <p class="mono label build-label reveal">// what I build</p>
+      <ul class="build reveal">
+        <li><span class="mono">01</span><h3>GenAI infrastructure</h3><p>LLM gateways, semantic caching, model routing, failover</p></li>
+        <li><span class="mono">02</span><h3>Backend &amp; distributed</h3><p>Caches, load balancing, circuit breakers, load testing</p></li>
+        <li><span class="mono">03</span><h3>Systems programming</h3><p>C, sockets, threads, synchronization, real-time sync</p></li>
+        <li><span class="mono">04</span><h3>ML &amp; security</h3><p>Deep learning, NLP, anomaly detection for VMs</p></li>
+      </ul>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <p class="chapter mono reveal"><span>Credits</span> stack</p>
+      <h2 class="section-title reveal" id="stack-title">Tech I <em>work with.</em></h2>
+      <dl class="credits reveal">
+        <div class="credit"><dt class="mono">Languages</dt><dd>Java <span aria-hidden="true">·</span> C++ <span aria-hidden="true">·</span> C <span aria-hidden="true">·</span> Python <span aria-hidden="true">·</span> SQL</dd></div>
+        <div class="credit"><dt class="mono">Backend &amp; Frameworks</dt><dd>Spring Boot <span aria-hidden="true">·</span> Flask <span aria-hidden="true">·</span> REST APIs</dd></div>
+        <div class="credit"><dt class="mono">Databases</dt><dd>MySQL <span aria-hidden="true">·</span> PostgreSQL <span aria-hidden="true">·</span> SQLite <span aria-hidden="true">·</span> Redis</dd></div>
+        <div class="credit"><dt class="mono">Cloud &amp; DevOps</dt><dd>AWS <span aria-hidden="true">·</span> Docker <span aria-hidden="true">·</span> GitHub Actions</dd></div>
+        <div class="credit"><dt class="mono">AI/ML</dt><dd>TensorFlow <span aria-hidden="true">·</span> Keras <span aria-hidden="true">·</span> Scikit-learn <span aria-hidden="true">·</span> LLM APIs</dd></div>
+        <div class="credit"><dt class="mono">Core CS</dt><dd>Data Structures &amp; Algorithms <span aria-hidden="true">·</span> OOP <span aria-hidden="true">·</span> DBMS <span aria-hidden="true">·</span> OS <span aria-hidden="true">·</span> Computer Networks</dd></div>
+        <div class="credit"><dt class="mono">Tools</dt><dd>Git <span aria-hidden="true">·</span> GitHub <span aria-hidden="true">·</span> Maven <span aria-hidden="true">·</span> VS Code <span aria-hidden="true">·</span> Jupyter</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ HONOURS ============ -->
+    <section class="section" id="honours" aria-labelledby="honours-title">
+      <p class="chapter mono reveal"><span>Accolades</span> honours</p>
+      <h2 class="section-title reveal" id="honours-title">Achievements &amp; <em>accomplishments.</em></h2>
+      <div class="honours reveal">
+        <ol class="awards">
+          <li><span class="mono">01</span><div><b>Selected for Amazon ML School 2026</b></div></li>
+          <li><span class="mono">02</span><div><b>Top 1,500 globally</b> out of 300,000+ participants in The Big Code by Google</div></li>
+          <li><span class="mono">03</span><div><b>National semi-finalist</b>, Flipkart GRiD 7.0</div></li>
+          <li><span class="mono">04</span><div><b>Participated</b> in <b>CodeItOn</b> by <b>Wells Fargo</b></div></li>
+          <li><span class="mono">05</span><div><b>Global rank 406</b> in a CodeChef rated contest, rating 1623</div></li>
+          <li><span class="mono">06</span><div><b>600+ DSA problems</b> solved on LeetCode in Java</div></li>
+          <li><span class="mono">07</span><div><b>Led a team</b> in Smart India Hackathon to national-level shortlisting</div></li>
+        </ol>
+        <aside class="certs" aria-labelledby="certs-title">
+          <h3 class="mono label" id="certs-title">certifications</h3>
+          <ul>
+            <li>AWS AI Practitioner Learning Plan<span class="mono">Amazon Web Services</span></li>
+            <li>Generative AI Fundamentals<span class="mono">Amazon Web Services</span></li>
+            <li>Java Programming: Solving Problems with Software<span class="mono">Duke University · Coursera</span></li>
+            <li>Object-Oriented Java Programming<span class="mono">UC San Diego · Coursera</span></li>
+            <li>Intro to Machine Learning<span class="mono">Kaggle</span></li>
+            <li>The Complete SQL Bootcamp<span class="mono">Udemy</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <p class="chapter mono reveal"><span>Tracklist</span> projects</p>
+      <h2 class="section-title reveal" id="projects-title">Things I've <em>built.</em></h2>
+      <p class="section-sub reveal">Five projects across GenAI infrastructure, systems programming, distributed systems, security and deep learning. Most come with a recording of them running.</p>
+      <div class="sides sides--one reveal">
+        <div class="side"><ol class="tracklist"><li><a class="track" href="#llmgate"><span class="track__no mono">01</span><span class="track__name">LLMGate</span><span class="track__genre mono">GenAI infrastructure</span><span class="track__time mono">74%</span></a></li><li><a class="track" href="#collabwrite"><span class="track__no mono">02</span><span class="track__name">CollabWrite-C</span><span class="track__genre mono">Systems programming</span><span class="track__time mono">120ms</span></a></li><li><a class="track" href="#dist-cache"><span class="track__no mono">03</span><span class="track__name">Distributed Cache</span><span class="track__genre mono">Distributed systems</span><span class="track__time mono">53%</span></a></li><li><a class="track" href="#vmi"><span class="track__no mono">04</span><span class="track__name">VMI-Sentinel</span><span class="track__genre mono">Security × ML</span><span class="track__time mono">0.98</span></a></li><li><a class="track" href="#skin"><span class="track__no mono">05</span><span class="track__name">Skin Disease Identification</span><span class="track__genre mono">Deep learning</span><span class="track__time mono">5 classes</span></a></li></ol></div>
+      </div>
+
+      <!-- LLMGate -->
+      <article class="project project--featured reveal" id="llmgate" data-track="01" aria-labelledby="p1">
+        <div class="project__media">
+          <div class="disc" aria-hidden="true"></div>
+          <div class="media" data-media>
+            <video muted loop playsinline preload="none" poster="assets/projects/llmgate/screenshot-1.png" aria-label="Terminal recording of LLMGate serving a cache miss, an exact cache hit, a semantic cache hit, auto routing and streaming">
+              <source src="assets/projects/llmgate/demo.mp4" type="video/mp4">
+            </video>
+            <button class="media__play" type="button" aria-label="Watch the demo in a larger view"><span></span></button>
+          </div>
+          <div class="thumbs">
+            <button class="thumb" type="button" data-full="assets/projects/llmgate/screenshot-1.png" data-caption="Cache miss, exact hit and semantic hit (similarity 0.99)"><img src="assets/projects/llmgate/screenshot-1.png" alt="Terminal showing cache miss and hits" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/llmgate/screenshot-2.png" data-caption="Grafana dashboard: traffic by provider, latency, outcomes"><img src="assets/projects/llmgate/screenshot-2.png" alt="Grafana dashboard for LLMGate" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/llmgate/screenshot-3.png" data-caption="Model auto routing and token streaming"><img src="assets/projects/llmgate/screenshot-3.png" alt="Terminal showing auto routing and streaming" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="project__body">
+          <div class="track-head" aria-hidden="true"><span class="track-head__no">01</span><div class="wave"></div><span class="track-head__time mono"></span></div>
+          <p class="project__meta mono"><span class="tag">lead single</span><span>GenAI infrastructure</span><span>Nov 2026 — present</span></p>
+          <h3 class="project__title" id="p1">LLMGate</h3>
+          <p class="project__deck">A cost-aware LLM gateway with semantic caching and intelligent routing. Apps change one URL; the gateway decides whether to call a model at all, which one, and what to do when a provider fails.</p>
+          <div class="metric"><span class="metric__num">74%</span><span class="metric__label">lower model cost from caching</span></div>
+          <ul class="chips mono" aria-label="Tech stack"><li>Java</li><li>Spring WebFlux</li><li>Redis</li><li>PostgreSQL (pgvector)</li><li>Docker</li><li>Prometheus</li><li>Grafana</li></ul>
+          <ul class="points">
+            <li>Built an OpenAI-compatible gateway that routes requests across Groq, Gemini and Ollama with retries, circuit breakers and automatic fallback, keeping <b>100% of requests successful during a simulated provider outage</b> (vs 35% without fallback).</li>
+            <li>Designed a two-layer exact (Redis) and semantic (pgvector) response cache with guards against wrong answers, reaching a <b>78% hit rate</b>, <b>74% lower model cost</b> and <b>18 ms cache hits vs 729 ms model calls</b>, with <b>0 wrong answers out of 117 hits</b>.</li>
+            <li>Load-tested at <b>3,000 req/s with 0 failures</b>, adding only <b>~1 ms median latency</b>, and added cost-aware <code>auto</code> routing that cut spend by <b>31%</b> at near-equal accuracy, plus API keys, rate limits and monthly budgets.</li>
+          </ul>
+          <a class="repo mono" href="https://github.com/Esheta08/llmgate" target="_blank" rel="noopener">view source ↗</a>
+        </div>
+      </article>
+
+      <!-- CollabWrite-C -->
+      <article class="project project--flip reveal" id="collabwrite" data-track="02" aria-labelledby="p2">
+        <div class="project__media">
+          <div class="disc" aria-hidden="true"></div>
+          <div class="media" data-media>
+            <video muted loop playsinline preload="none" poster="assets/projects/collabwrite/screenshot-1.png" aria-label="Two terminal editors, alice and bob, typing into the same document at the same time">
+              <source src="assets/projects/collabwrite/demo.mp4" type="video/mp4">
+            </video>
+            <button class="media__play" type="button" aria-label="Watch the demo in a larger view"><span></span></button>
+          </div>
+          <div class="thumbs">
+            <button class="thumb" type="button" data-full="assets/projects/collabwrite/screenshot-1.png" data-caption="Both editors converge on the same text"><img src="assets/projects/collabwrite/screenshot-1.png" alt="Two editors showing identical documents" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/collabwrite/screenshot-2.png" data-caption="Version diff against v1"><img src="assets/projects/collabwrite/screenshot-2.png" alt="Diff popup in the editor" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/collabwrite/screenshot-3.png" data-caption="Who is here, and on which line"><img src="assets/projects/collabwrite/screenshot-3.png" alt="Presence popup in the editor" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="project__body">
+          <div class="track-head" aria-hidden="true"><span class="track-head__no">02</span><div class="wave"></div><span class="track-head__time mono"></span></div>
+          <p class="project__meta mono"><span>Systems programming</span><span>Aug — Oct 2025</span></p>
+          <h3 class="project__title" id="p2">CollabWrite-C</h3>
+          <p class="project__deck">A real-time collaborative text editor written from scratch in C. Several people edit one document over a LAN and see each other type.</p>
+          <div class="metric"><span class="metric__num">~120ms</span><span class="metric__label">sync across 10+ concurrent users</span></div>
+          <ul class="chips mono" aria-label="Tech stack"><li>C</li><li>TCP sockets</li><li>POSIX threads</li><li>Mutex sync</li><li>SQLite</li><li>ncurses</li></ul>
+          <ul class="points">
+            <li>Architected a LAN-based collaborative editor on a TCP client-server design in C, supporting <b>10+ concurrent users</b> with real-time document sync at <b>~120 ms latency</b>.</li>
+            <li>Implemented character-level <b>Operational Transformation (OT)</b> with mutex-protected edit ordering, so <b>4 users typing on the same line lose no keystrokes</b>.</li>
+            <li>Engineered a full-screen ncurses editor with <b>live multi-user cursors</b>, <b>shared undo/redo</b> and <b>version history with line-level diff and one-click restore</b>, validated through <b>randomized OT tests</b> and <b>ThreadSanitizer/AddressSanitizer</b> checks in a CI pipeline.</li>
+          </ul>
+          <a class="repo mono" href="https://github.com/Esheta08/CollabWrite-C" target="_blank" rel="noopener">view source ↗</a>
+        </div>
+      </article>
+
+      <!-- Distributed cache -->
+      <article class="project reveal" id="dist-cache" data-track="03" aria-labelledby="p3">
+        <div class="project__media">
+          <div class="disc" aria-hidden="true"></div>
+          <div class="media" data-media>
+            <video muted loop playsinline preload="none" poster="assets/projects/dist-cache/screenshot-1.png" aria-label="Swing dashboard switching to consistent hashing, killing a server and recovering it">
+              <source src="assets/projects/dist-cache/demo.mp4" type="video/mp4">
+            </video>
+            <button class="media__play" type="button" aria-label="Watch the demo in a larger view"><span></span></button>
+          </div>
+          <div class="thumbs">
+            <button class="thumb" type="button" data-full="assets/projects/dist-cache/screenshot-1.png" data-caption="Server 2 down, circuit open, traffic rerouted"><img src="assets/projects/dist-cache/screenshot-1.png" alt="Dashboard with a failed server" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/dist-cache/screenshot-2.png" data-caption="Live metrics and network topology"><img src="assets/projects/dist-cache/screenshot-2.png" alt="Dashboard metrics" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/dist-cache/screenshot-4.png" data-caption="Failure detection through health checks"><img src="assets/projects/dist-cache/screenshot-4.png" alt="Failure detection view" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="project__body">
+          <div class="track-head" aria-hidden="true"><span class="track-head__no">03</span><div class="wave"></div><span class="track-head__time mono"></span></div>
+          <p class="project__meta mono"><span>Distributed systems</span><span>Nov 2025 — Jan 2026</span></p>
+          <h3 class="project__title" id="p3">Distributed Cache &amp; Load Optimizer</h3>
+          <p class="project__deck">A simulator for a small distributed cache: requests cross a weighted network, a balancer picks a server, servers crash, and every millisecond is measured.</p>
+          <div class="metric"><span class="metric__num">30→53%</span><span class="metric__label">cache hit ratio with consistent hashing</span></div>
+          <ul class="chips mono" aria-label="Tech stack"><li>Java</li><li>LRU / LFU / ARC</li><li>Consistent hashing</li><li>Dijkstra</li><li>Swing</li><li>JUnit</li></ul>
+          <ul class="points">
+            <li>Built a distributed cache simulator with <b>4 load-balancing strategies</b> and <b>3 eviction policies (LRU, LFU, ARC)</b>, comparing all <b>12 combinations</b> on identical seeded traffic.</li>
+            <li>Showed that consistent hashing <b>raises the cache hit ratio from 30% to 53%</b> and <b>cuts average latency by 27–32%</b>, using O(1) HashMap + doubly-linked-list caches.</li>
+            <li>Added Dijkstra-based network routing, failure detection through health checks and circuit breakers, and a live Swing dashboard, all covered by <b>107 JUnit tests</b>.</li>
+          </ul>
+          <a class="repo mono" href="https://github.com/Esheta08/Distributed-Cache-and-Load-Optimizer-Simulator" target="_blank" rel="noopener">view source ↗</a>
+        </div>
+      </article>
+
+      <!-- VMI-Sentinel -->
+      <article class="project project--flip reveal" id="vmi" data-track="04" aria-labelledby="p4">
+        <div class="project__media">
+          <div class="disc" aria-hidden="true"></div>
+          <div class="media" data-media>
+            <video muted loop playsinline preload="none" poster="assets/projects/vmi-sentinel/screenshot-1.png" aria-label="Animated anomaly-score timeline from a real evaluation session, with attacks highlighted">
+              <source src="assets/projects/vmi-sentinel/demo.mp4" type="video/mp4">
+            </video>
+            <button class="media__play" type="button" aria-label="Watch the demo in a larger view"><span></span></button>
+          </div>
+          <p class="media-note mono">Replay of a real evaluation session from the project's results.</p>
+          <div class="thumbs">
+            <button class="thumb" type="button" data-full="assets/projects/vmi-sentinel/screenshot-1.png" data-caption="Anomaly-score timeline with alerts"><img src="assets/projects/vmi-sentinel/screenshot-1.png" alt="Anomaly score timeline" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/vmi-sentinel/screenshot-2.png" data-caption="Detector comparison on held-out sessions"><img src="assets/projects/vmi-sentinel/screenshot-2.png" alt="Detector comparison chart" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/vmi-sentinel/screenshot-3.png" data-caption="Architecture: guest VM to dashboard"><img src="assets/projects/vmi-sentinel/screenshot-3.png" alt="Architecture diagram" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="project__body">
+          <div class="track-head" aria-hidden="true"><span class="track-head__no">04</span><div class="wave"></div><span class="track-head__time mono"></span></div>
+          <p class="project__meta mono"><span>Security × ML</span><span>Sep — Nov 2026</span></p>
+          <h3 class="project__title" id="p4">VMI-Sentinel</h3>
+          <p class="project__deck">Security monitoring for virtual machines that never runs inside them. It reads a guest's processes through the hypervisor, so malware inside can't tamper with it.</p>
+          <div class="metric"><span class="metric__num">0.98</span><span class="metric__label">ROC-AUC on held-out sessions</span></div>
+          <ul class="chips mono" aria-label="Tech stack"><li>C</li><li>Python</li><li>QEMU/KVM</li><li>LibVMI</li><li>scikit-learn</li><li>PostgreSQL</li><li>Streamlit</li></ul>
+          <ul class="points">
+            <li>Developed an agentless monitor that observes a guest VM's processes <b>from outside the OS through the hypervisor</b>, so malware inside the VM can't tamper with it.</li>
+            <li>Trained an <b>Isolation Forest</b> anomaly detector on <b>5 process features over 30-second windows</b>, reaching <b>ROC-AUC up to 0.98</b> and <b>detecting 100% of fast and slow attack windows</b>.</li>
+            <li>Stored events and alerts in PostgreSQL for forensic history and built a Streamlit dashboard for timelines, anomaly scores and alerts.</li>
+          </ul>
+          <a class="repo mono" href="https://github.com/Esheta08/VMI-Sentinel-Virtual-Machine-Introspection-Based-Security-and-Forensic-Monitoring-System" target="_blank" rel="noopener">view source ↗</a>
+        </div>
+      </article>
+
+      <!-- Skin disease -->
+      <article class="project reveal" id="skin" data-track="05" aria-labelledby="p5">
+        <div class="project__media">
+          <div class="disc" aria-hidden="true"></div>
+          <button class="media media--still thumb" type="button" data-full="assets/projects/skin-disease/screenshot-2.png" data-caption="The dataset: five conditions, 2,205 training and 550 test images">
+            <img src="assets/projects/skin-disease/screenshot-2.png" alt="Sample images from the dataset: acne, melanoma, psoriasis, rosacea and vitiligo" loading="lazy">
+          </button>
+          <div class="thumbs">
+            <button class="thumb" type="button" data-full="assets/projects/skin-disease/screenshot-1.png" data-caption="The upload panel with an image ready for inference"><img src="assets/projects/skin-disease/screenshot-1.png" alt="Web app with a skin image selected" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/skin-disease/screenshot-3.png" data-caption="The Flask web app's upload panel"><img src="assets/projects/skin-disease/screenshot-3.png" alt="Web app upload panel" loading="lazy"></button>
+            <button class="thumb" type="button" data-full="assets/projects/skin-disease/screenshot-2.png" data-caption="The dataset: five conditions, 2,205 training and 550 test images"><img src="assets/projects/skin-disease/screenshot-2.png" alt="Dataset sample grid" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="project__body">
+          <div class="track-head" aria-hidden="true"><span class="track-head__no">05</span><div class="wave"></div><span class="track-head__time mono"></span></div>
+          <p class="project__meta mono"><span>Deep learning</span><span>May — Jul 2025</span></p>
+          <h3 class="project__title" id="p5">Skin Disease Identification</h3>
+          <p class="project__deck">A web app that looks at a photo of skin and names the likely condition, out of five: acne, melanoma, psoriasis, rosacea and vitiligo.</p>
+          <div class="metric"><span class="metric__num">5</span><span class="metric__label">conditions, 2,205 training images</span></div>
+          <ul class="chips mono" aria-label="Tech stack"><li>Python</li><li>TensorFlow</li><li>MobileNetV2</li><li>Flask</li><li>jQuery AJAX</li></ul>
+          <ul class="points">
+            <li>Fine-tuned <b>MobileNetV2</b> with transfer learning to classify <b>5 skin diseases</b>, reaching <b>18% higher accuracy than a custom CNN baseline</b>.</li>
+            <li>Built a preprocessing and augmentation pipeline (resizing, normalization, augmentation) that improved generalization across <b>1,000+ images</b>.</li>
+            <li>Deployed the model in a <b>Flask</b> web app with AJAX-based asynchronous predictions, giving real-time results without page reloads.</li>
+          </ul>
+          <a class="repo mono" href="https://github.com/Esheta08/Skin-Disease-Identification-Using-DL" target="_blank" rel="noopener">view source ↗</a>
+        </div>
+      </article>
+
+      <p class="more mono reveal">more on <a href="https://github.com/Esheta08" target="_blank" rel="noopener">github.com/Esheta08 ↗</a></p>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <p class="chapter mono reveal"><span>Bookings</span> contact</p>
+      <h2 class="contact__title reveal" id="contact-title">Let's build something <em>together.</em></h2>
+      <p class="section-sub reveal">Working on something at the edge of systems and AI, or hiring for it? I'd like to hear about it.</p>
+      <ul class="contact__links reveal">
+        <li><a href="mailto:eshetachugh34@gmail.com"><span class="mono label">email</span>eshetachugh34@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/esheta08/" target="_blank" rel="noopener"><span class="mono label">linkedin</span>in/esheta08 ↗</a></li>
+        <li><a href="https://github.com/Esheta08" target="_blank" rel="noopener"><span class="mono label">github</span>Esheta08 ↗</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© 2026 Esheta · All tracks written and produced by Esheta</span>
+    <a href="#top" class="flip">That's the whole record · play it again ↺</a>
+  </footer>
+
+  <div class="player" id="player" aria-label="Now playing" hidden>
+    <div class="player__disc" aria-hidden="true"></div>
+    <div class="player__info">
+      <p class="player__now mono">now playing · <span class="player__no">01</span></p>
+      <p class="player__title">LLMGate</p>
+    </div>
+    <div class="player__controls">
+      <button class="pbtn" type="button" data-act="prev" aria-label="Previous track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+      <button class="pbtn pbtn--main" type="button" data-act="play" aria-label="Play demo"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+      <button class="pbtn" type="button" data-act="next" aria-label="Next track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+    </div>
+    <div class="player__bar" aria-hidden="true"><i></i></div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <figure>
+      <img alt="">
+      <video class="lightbox__video" controls playsinline preload="none" hidden></video>
+      <figcaption class="mono"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js?v=11"></script>
+</body>
+</html>
